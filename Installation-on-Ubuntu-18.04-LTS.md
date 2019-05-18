@@ -255,7 +255,7 @@ quit
 
 ## 9. Set Up Trojan-Panel Environment
 
-Copy the sample file environment variable file to its final destination:
+Copy the the sample environment variable file to its final destination:
 
 ```
 cp .env.example .env
@@ -285,7 +285,7 @@ and
 DB_PASSWORD=RzNjmuA3kokja9qL
 ```
 
-Create table:
+Create tables:
 
 ```
 php artisan migrate
