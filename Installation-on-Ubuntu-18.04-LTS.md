@@ -230,7 +230,9 @@ CREATE DATABASE trojan;
 
 Create a user for the Trojan-Panel database with the strong password generated above:
 
+```
 GRANT ALL PRIVILEGES ON trojan.* to trojan@'%' IDENTIFIED BY 'RzNjmuA3kokja9qL';
+```
 
 Reload privileges:
 
