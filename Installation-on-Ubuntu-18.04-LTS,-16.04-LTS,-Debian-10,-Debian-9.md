@@ -71,7 +71,7 @@ Set up Certbot to do renewal every 90 days:
 sudo certbot renew --dry-run
 ```
 
-Open a browser and do an initial test of the HTTPS version of the website. You see a message, "Welcome to Nginx!"
+Open a browser and do an initial test of the HTTPS version of the website. You will see a message, "Welcome to nginx!"
 
 ## 3. Install MariaDB
 
@@ -219,7 +219,7 @@ Insert contents:
 ?>
 ```
 
-Test the HTTPS index page. You see the PHP info page.
+Test the HTTPS index page. You will see the PHP info page.
 
 ## 7. Install Trojan-Panel Prerequisites
 
