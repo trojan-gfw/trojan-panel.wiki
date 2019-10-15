@@ -10,10 +10,10 @@ sudo apt upgrade
 Install Nginx:
 
 ```
-sudo apt install nginx
+sudo apt install Nginx
 ```
 
-Remove the default nginx configuration file:
+Remove the default Nginx configuration file:
 
 ```
 sudo rm /etc/nginx/sites-enabled/default
@@ -71,7 +71,7 @@ Set up Certbot to do renewal every 90 days:
 sudo certbot renew --dry-run
 ```
 
-Open browser and do initial test of HTTPS version of website. You see message, "Welcome to nginx!"
+Open a browser and do an initial test of the HTTPS version of the website. You see a message, "Welcome to Nginx!"
 
 ## 3. Install MariaDB
 
@@ -184,13 +184,13 @@ Update your site definition:
 sudo vi /etc/nginx/sites-available/www.example.com
 ```
 
-Add index.php as first possibility for index file:
+Add index.php as the first possibility for index file:
 
 ```
 index index.php index.html index.htm index.nginx-debian.html;
 ```
 
-Uncomment PHP location block, and make sure unix socket file name corresponds to PHP version (One can use `php -v` to identify the version of PHP):
+Uncomment PHP location block, and make sure `unix` socket file name corresponds to PHP version (One can use `php -v` to identify the version of PHP):
 
 ```
     location ~ \.php$ {
@@ -205,7 +205,7 @@ Restart Nginx:
 sudo systemctl restart nginx
 ```
  
-Build test page:
+Build a test page:
 
 ```
 sudo vi /var/www/html/index.php
@@ -219,7 +219,7 @@ Insert contents:
 ?>
 ```
 
-Test HTTPS index page. You see PHP info page.
+Test the HTTPS index page. You see the PHP info page.
 
 ## 7. Install Trojan-Panel Prerequisites
 
