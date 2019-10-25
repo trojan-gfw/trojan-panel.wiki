@@ -190,7 +190,7 @@ Add index.php as the first possibility for index file:
 index index.php index.html index.htm index.nginx-debian.html;
 ```
 
-Uncomment PHP location block, and make sure `unix` socket file name corresponds to PHP version (One can use `php -v` to identify the version of PHP):
+Uncomment PHP location block, and make sure `unix` socket file name corresponds to the PHP version you installed(One can use `php -v` to identify the version of PHP):
 
 ```
     location ~ \.php$ {
