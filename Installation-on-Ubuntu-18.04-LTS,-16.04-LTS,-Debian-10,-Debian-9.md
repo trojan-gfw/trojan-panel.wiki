@@ -10,7 +10,7 @@ sudo apt upgrade
 Install Nginx:
 
 ```
-sudo apt install Nginx
+sudo apt install nginx
 ```
 
 Remove the default Nginx configuration file:
