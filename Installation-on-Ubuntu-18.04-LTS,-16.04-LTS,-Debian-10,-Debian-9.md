@@ -3,14 +3,14 @@
 Update system:
 
 ```
-sudo apt update
-sudo apt upgrade
+sudo apt-get update
+sudo apt-get upgrade
 ```
 
 Install Nginx:
 
 ```
-sudo apt install nginx
+sudo apt-get install nginx -y
 ```
 
 Remove the default Nginx configuration file:
@@ -78,7 +78,7 @@ Open a browser and do an initial test of the HTTPS version of the website. You w
 Install packages:
 
 ```
-sudo apt install mariadb-server
+sudo apt install mariadb-server -y
 ```
 
 Secure MariaDB:
@@ -146,7 +146,7 @@ SELECT User FROM mysql.user;
 Quit MariaDB shell:
 
 ```
-quit
+quit;
 ```
 
 ## 5. Install PHP
@@ -226,7 +226,7 @@ Test the HTTPS index page. You will see the PHP info page.
 Install Laravel prerequisites:
 
 ```
-sudo apt install curl git unzip
+sudo apt install curl git unzip -y
 ```
 
 Install PHP composer:
