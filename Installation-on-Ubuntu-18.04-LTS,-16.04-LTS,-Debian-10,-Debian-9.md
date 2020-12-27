@@ -254,6 +254,7 @@ Note: run as a non-root user, otherwise you will get an error when running `npm 
 sudo git clone https://github.com/trojan-gfw/trojan-panel.git
 sudo chown -R $USER:$USER trojan-panel
 cd trojan-panel
+rm -f composer.lock
 composer install
 npm install
 ```
